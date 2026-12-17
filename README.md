@@ -14,4 +14,3 @@ Transistor-level simulation of a 2-input TTL-style NAND gate powered from a `5 V
 
 ## Simulation Screenshot
 ![2-Input TTL NAND Gate Simulation](Screenshot_20261216-233323.jpg)
-LINK : https://www.protosimulator.com/share?circuit-v2=TTL_NAND_1797443010574
